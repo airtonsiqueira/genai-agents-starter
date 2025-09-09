@@ -1,0 +1,28 @@
+# Web/API
+flask==3.0.3
+
+# Configuração e validação
+pydantic==2.9.2
+pydantic-settings==2.3.4
+python-dotenv==1.0.1
+
+# LangGraph e LangChain (core da orquestração)
+langgraph==0.0.52
+langchain==0.2.14
+langchain-core==0.2.38
+
+# Clientes externos e busca
+requests==2.32.3
+ddgs
+
+# Logging estruturado
+structlog==24.4.0
+
+# Utilitários
+tqdm==4.66.4
+typing-extensions==4.12.2
+
+# Testes e debug (opcional, remova se não quiser no build)
+pytest==8.2.2
+ipython==8.26.0
+ollama

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+env_deloitte
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+# Build
+dist/
+build/
+# Docker
+*.log
+# K8s (gerados ou locais)
+k8s/generated/

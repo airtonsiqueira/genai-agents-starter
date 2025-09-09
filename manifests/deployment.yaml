@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: case-faq
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: case-faq
+  template:
+    metadata:
+      labels:
+        app: case-faq
+    spec:
+      containers:
+        - name: case-faq
+          image: case-faq:api
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: case-faq-config
+            - secretRef:
+                name: case-faq-secrets

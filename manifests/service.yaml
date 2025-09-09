@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: case-faq-service
+spec:
+  selector:
+    app: case-faq
+  ports:
+    - protocol: TCP
+      port: 8000
+      targetPort: 8000
+  type: NodePort
